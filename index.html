@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Ujjawal | Frontend Developer</title>
+  <meta name="description"
+    content="I'm Ujjawal, a frontend developer who builds beautiful, responsive, and interactive websites using HTML, CSS, JavaScript, React, Tailwind CSS, Framer Motion, and GSAP.">
+  <meta name="author" content="Ujjawal Yadav">
+  <meta name="language" content="en">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (for Facebook, LinkedIn) -->
+  <meta property="og:title" content="Ujjawal | Frontend Developer">
+  <meta property="og:description" content="Transforming concepts into beautiful, responsive web experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ujjawalraosahab.netlify.app">
+  <meta property="og:image" content="./assets/Og.png">
+
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="./assets/Favicon-Icon.png">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="" id="body">
+  <!-- navbar -->
+  <header>
+    <nav class='relative flex items-center justify-center z-10 '>
+      <ul
+        class="flex items-center justify-center lg:hover:w-[38%] xl:hover:w-[25%] transition-all ease-out 1s gap-3 md:gap-4 bg-black-300/75 duration-300 backdrop-blur-lg border-2 border-gray-300 shadow-lg p-2 xl:p-4 fixed bottom-8 md:w-[50%] lg:w-[35%] xl:w-[23%] rounded-full text-2xl">
+
+        <li>
+          <a href="#body" aria-label="Home" class="hover:cursor-pointer">
+            <i class="fa-solid fa-house hover:scale-125 transition duration-150 ease-out hover:ease-in"></i>
+          </a>
+        </li>
+
+        <span class="text-stone-500 font-mono">|</span>
+
+        <li>
+          <a href="https://github.com/Ujjawalrao" aria-label="GitHub"
+            class="hover:cursor-pointer hover:scale-125 outline-none hover:border-none hover:rounded-full hover:px-1 transition-all duration-150 ease-out hover:ease-in">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://x.com/ujjawalyadavv" aria-label="Twitter"
+            class="hover:cursor-pointer hover:scale-125 outline-none hover:border-none hover:rounded-full hover:px-1 transition-all duration-150 ease-out hover:ease-in">
+            <i class="fa-brands fa-square-x-twitter"></i>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/ujjawal-yadav-42951a273/" aria-label="LinkedIn"
+            class="hover:cursor-pointer hover:scale-125 outline-none hover:border-none hover:rounded-full hover:px-1 transition-all duration-150 ease-out hover:ease-in">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:aatishyadav31@gmail.com" aria-label="Email"
+            class="hover:cursor-pointer hover:scale-125 outline-none hover:border-none hover:rounded-full hover:px-1 transition-all duration-150 ease-out hover:ease-in">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </li>
+
+        <span class="text-stone-500 font-mono">|</span>
+
+        <li>
+          <button id="mode" aria-label="Toggle Theme"
+            class="hover:cursor-pointer hover:scale-125 transition duration-150 ease-out hover:ease-in">
+            <i class="fa-solid fa-cloud-sun"></i>
+          </button>
+        </li>
+      </ul>
+
+    </nav>
+  </header>
+  <!-- main -->
+  <main class="flex justify-center items-center  xl:pt-20 xl:pb-10 p-8" id="profile">
+    <section class="max-w-[700px]" id="maincnt">
+      <!-- hero  -->
+      <hero id="Home" class="">
+        <div class='flex item justify-between'>
+          <div class='flex item justify-between w-full gap-2'>
+            <div class=' flex justify-center flex-col gap-2 w-full'>
+              <h1 class="font-bold text-2xl xl:text-5xl inline-block">I'm Ujjawal</h1>
+
+              <h2 id="tagline" class="max-w-[600px] font-sans tracking-wide">
+                Frontend Developer <br>
+                Turning ideas into engaging digital experiences.
+              </h2>
+
+              <a href="https://ujjawalresume.vercel.app/"
+                class="inline-block mt-4 text-sm xl:text-base text-blue-600 underline hover:opacity-80 transition">
+                Digital Resume
+              </a>
+
+            </div>
+            <div id="profile-pic" class='flex flex-col gap-1 justify-center items-center'>
+              <div
+                class="w-[25vw] sm:w-[10vw] rounded-full border-4 border-gray-400/50 overflow-hidden transition-all duration-700 ease-in-out group">
+                <img
+                  src="https://avatars.githubusercontent.com/u/147393190?s=400&u=91f92056bcb48ced74cd2aeb4a2a968831580c09&v=4"
+                  alt="Ujjawal's profile"
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out" />
+              </div>
+              <center><a
+                  class="text-[12px] sm:text-[16px] whitespace-nowrap hover:bg-gray-200/20 bg-blue-300/30 px-2 mt-1 rounded-full border border-gray-100 hover:tracking-wide duration-300 ease-in-out "
+                  aria-label="Resume download button" href="./assets/Ujjawal_sCV.pdf" download>Resume <i
+                    class="fa-solid fa-download"></i></a></center>
+            </div>
+          </div>
+        </div>
+      </hero>
+      <!-- about -->
+      <section id="About" class="w-full flex justify-center items-center mt-8">
+        <div class="max-w-5xl w-full backdrop-blur-sm rounded-xl shadow-xl p-6 md:p-12 border border-gray-600">
+
+          <!-- About Me -->
+          <div>
+            <h2 class="text-xl font-bold text-center mb-6">👨‍💻 About Me</h2>
+            <p class="text-base md:text-lg leading-relaxed">
+              I'm a creative and detail-oriented frontend developer passionate about
+              turning ideas into interactive, user-friendly digital experiences. I specialize in crafting responsive
+              websites and mobile apps using modern tools and libraries.
+            </p>
+            <p class="text-base md:text-lg mt-4 leading-relaxed">
+              I focus on writing clean, efficient code and enjoy collaborating with teams to bring impactful UI designs
+              to life. I'm always eager to learn new technologies and challenge myself through real-world projects.
+            </p>
+            <p class="text-base md:text-lg mt-4 leading-relaxed">
+              Currently, I'm seeking an opportunity to contribute to dynamic teams as a frontend developer and
+              grow professionally in the tech industry.
+            </p>
+          </div>
+
+          <!-- Divider -->
+          <div class="w-full border-t my-10"></div>
+
+          <!-- Education -->
+          <div id="education">
+            <h2 class="text-xl font-bold text-center mb-6">🎓 Education</h2>
+            <ul class="space-y-4 text-base md:text-lg">
+              <li class="flex items-start gap-3">
+                <span>•</span>
+                <span>
+                  Currently pursuing <strong>Bachelor of Computer Applications (BCA)</strong>
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span>•</span>
+                <span>
+                  Completed <strong>C.C.D.L. Computer Course</strong> (6 months) at <strong>HARTRON Skill
+                    Centre</strong>, Hisar – covering computer fundamentals and frontend technologies.
+                </span>
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- project -->
+      <section class="mt-8" id="Project">
+        <h2 id="Project-title" class="font-bold text-2xl  text-center">🧩 Project</h2>
+        <div class="inner-cont my-4">
+
+          <!-- Louis Vuitton -->
+          <div id="Project-1" class="vdo-container rounded-lg my-8 shadow-lg shadow-gray-700">
+            <div>
+              <img src="./assets/louis-vuitton.png" alt="Louis Vuitton project landing page" width="600" height="400"
+                loading="lazy" class="w-full h-auto rounded-lg">
+            </div>
+            <div class="p-2">
+              <h2 class="uppercase font-bold">Louis Vuitton</h2>
+              <p class="text-gray-500">
+                Designed a responsive and elegant landing page inspired by the Louis Vuitton
+                website using HTML, Tailwind CSS, and JavaScript, Gsap. Features include a luxury-themed UI,
+                interactive product sections, smooth animations, and mobile-friendly design.
+              </p>
+              <div class="my-2">
+                <a href="https://louis-vuitton-webpage.vercel.app/" aria-label="Visit Louis Vuitton project website">
+                  <span class="bg-blue-500 hover:bg-blue-700 font-bold text-white px-3 py-[3px] rounded-lg">
+                    <i class="fa-solid fa-globe"></i> Website
+                  </span>
+                </a>
+                <a href="https://github.com/Ujjawalrao/Louis-Vuitton-webpage"
+                  aria-label="View Louis Vuitton source code on GitHub">
+                  <span class="bg-zinc-700 font-bold text-white px-3 py-[3px] rounded-lg ml-1">
+                    <i class="fa-brands fa-github"></i> Source
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mercedes -->
+          <div id="Project-3" class="vdo-container rounded-lg my-8 shadow-lg shadow-gray-700">
+            <div>
+              <img src="./assets/mercedes.png" alt="Mercedes car brand landing page" width="600" height="400"
+                loading="lazy" class="w-full h-auto rounded-lg">
+            </div>
+            <div class="p-2">
+              <h2 class="uppercase font-bold">Mercedes Car-Brand</h2>
+              <p class="text-gray-500">
+                Developed a sleek and responsive landing page for a car brand using React and Framer Motion.
+                The project features a modern user interface, smooth scroll-based animations, and a mobile-first layout.
+              </p>
+              <div class="my-2">
+                <a href="https://mercedes-ui-eight.vercel.app/" aria-label="Visit Mercedes project website">
+                  <span class="bg-blue-500 hover:bg-blue-700 font-bold text-white px-3 py-[3px] rounded-lg">
+                    <i class="fa-solid fa-globe"></i> Website
+                  </span>
+                </a>
+                <a href="https://github.com/Ujjawalrao/Mercedes-UI" aria-label="View Mercedes source code on GitHub">
+                  <span class="bg-zinc-700 font-bold text-white px-3 py-[3px] rounded-lg ml-1">
+                    <i class="fa-brands fa-github"></i> Source
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chapter-2 -->
+          <div id="Project-2" class="vdo-container rounded-lg my-8 shadow-lg shadow-gray-700">
+            <div>
+              <img src="./assets/Chapter-2.png" alt="Chapter-2Dril fashion brand landing page" width="600" height="400"
+                loading="lazy" class="w-full h-auto rounded-lg">
+            </div>
+            <div class="p-2">
+              <h2 class="uppercase font-bold">Chapter-2Dril</h2>
+              <p class="text-gray-500">
+                Built a modern and responsive landing page for a fashion brand using React and Framer Motion.
+                Features a clean UI, product showcase, smooth animations, and mobile-first design inspired by high-end
+                streetwear aesthetics.
+              </p>
+              <div class="my-2">
+                <a href="https://e-commerce-clothing-one.vercel.app/" aria-label="Visit Chapter-2Dril website">
+                  <span class="bg-blue-500 hover:bg-blue-700 font-bold text-white px-3 py-[3px] rounded-lg">
+                    <i class="fa-solid fa-globe"></i> Website
+                  </span>
+                </a>
+                <a href="https://github.com/Ujjawalrao/Chapter2dril"
+                  aria-label="View Chapter-2Dril source code on GitHub">
+                  <span class="bg-zinc-700 font-bold text-white px-3 py-[3px] rounded-lg ml-1">
+                    <i class="fa-brands fa-github"></i> Source
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smilecare -->
+          <div id="Project-4" class="vdo-container rounded-lg my-8 shadow-lg shadow-gray-700">
+            <div>
+              <img src="./assets/smilecare.png" alt="Smilecare dental clinic landing page" width="600" height="400"
+                loading="lazy" class="w-full h-auto rounded-lg">
+            </div>
+            <div class="p-2">
+              <h2 class="uppercase font-bold">Smilecare :)</h2>
+              <p class="text-gray-500">
+                Created a clean and responsive dental clinic landing page using HTML, Tailwind CSS, and JavaScript.
+                Features include a professional layout, services section, appointment CTA, and mobile-optimized design.
+              </p>
+              <div class="my-2">
+                <a href="https://dentistteeth-ui.vercel.app/" aria-label="Visit Smilecare website">
+                  <span class="bg-blue-500 hover:bg-blue-700 font-bold text-white px-3 py-[3px] rounded-lg">
+                    <i class="fa-solid fa-globe"></i> Website
+                  </span>
+                </a>
+                <a href="https://github.com/Ujjawalrao/Dentistteeth-ui"
+                  aria-label="View Smilecare source code on GitHub">
+                  <span class="bg-zinc-700 font-bold text-white px-3 py-[3px] rounded-lg ml-1">
+                    <i class="fa-brands fa-github"></i> Source
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- Tach skill-->
+      <section id="tech" class="bg-transparent py-10 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+          <h2 class="text-xl font-bold mb-16">
+            My Tech Stack
+          </h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8 text-white">
+            <!-- Skill Card -->
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-yellow-700 to-orange-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                  alt="html5-picture" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">HTML5</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-blue-400 to-cyan-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3-picture"
+                  class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">CSS3</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-teal-400 to-blue-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-tailwind-9294852-7577995.png"
+                  alt="tailwind-picture" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">Tailwind CSS</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-yellow-400 to-orange-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                  alt="javascript" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">JavaScript</p>
+              </div>
+            </div>
+
+            <!-- TypeScript -->
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-blue-600 to-blue-400 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+                  alt="typescript" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">TypeScript</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-blue-400 to-purple-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react"
+                  class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">React.js</p>
+              </div>
+            </div>
+
+            <!-- Next.js -->
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-gray-600 to-black opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img
+                  src="https://imgs.search.brave.com/C9sOBdg8PXHdzxsPA7c_yL_X7_rukWp_hWK1cIVzj20/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzQ0LzIvbmV4dC1q/cy1pY29uLWxvZ28t/cG5nX3NlZWtsb2dv/LTQ0OTgyNS5wbmc"
+                  alt="next.js-Icon" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">Next.js</p>
+              </div>
+            </div>
+            <!-- end next.js -->
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-blue-400 to-pink-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://attact.co/_next/image?url=%2Fframer-motion-logo.png&w=1080&q=75"
+                  alt="Fframer-motion-logo" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">Framer Motion</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-green-400 to-lime-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://i.pinimg.com/originals/5b/71/b1/5b71b13d08c24d709b3313ea9a889277.png"
+                  alt="gsap-picture" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">GSAP</p>
+              </div>
+            </div>
+
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-pink-400 to-fuchsia-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn-icons-png.flaticon.com/512/4712/4712104.png" alt="A.I-tool-picture"
+                  class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">AI Tools</p>
+              </div>
+            </div>
+
+
+
+            <!-- React Native -->
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-indigo-500 to-purple-500 opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                  alt="react-native" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">React Native</p>
+              </div>
+            </div>
+
+            <!-- GitHub -->
+            <div
+              class="tech-box relative group bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-2xl overflow-hidden shadow-xl border border-gray-700 hover:scale-105 transition-transform">
+              <div
+                class="absolute -inset-px bg-gradient-to-tr from-gray-600 to-black opacity-0 group-hover:opacity-100 blur-md rounded-2xl transition duration-500">
+              </div>
+              <div class="relative z-10 flex flex-col items-center">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="github" class="w-14 h-14 mb-4" />
+                <p class="text-sm font-semibold">GitHub</p>
+              </div>
+            </div>
+            <!-- end GitHub -->
+
+
+          </div>
+        </div>
+      </section>
+      <!-- soft skill -->
+      <section id="soft-skill-title" class="py-14">
+        <div class="max-w-[600px] mx-auto">
+          <h2 class="text-xl sm:text-2xl font-bold text-center mb-10">🌟 Soft Skills</h2>
+
+          <div class="space-y-6">
+
+            <!-- Card: Communication -->
+            <div
+              class="flex items-start gap-4 p-5 rounded-xl shadow-sm hover:shadow-md transition border border-gray-100">
+              <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-blue-600 rounded-full">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path
+                    d="M8 10h.01M12 10h.01M16 10h.01M9 16h6m2 4H7a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v12a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Communication</h3>
+                <p class="text-sm">Effective verbal and written communication skills.</p>
+              </div>
+            </div>
+
+            <!-- Card: Confidence -->
+            <div
+              class="flex items-start gap-4 p-5 rounded-xl shadow-sm hover:shadow-md transition border border-gray-100">
+              <div class="w-12 h-12 flex items-center justify-center bg-purple-100 text-purple-600 rounded-full">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path d="M12 14l6.16-3.422A12.083 12.083 0 0112 21.5a12.083 12.083 0 01-6.16-10.922L12 14z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold ">Confidence</h3>
+                <p class="text-sm">Self-motivated and goal-oriented approach.</p>
+              </div>
+            </div>
+
+            <!-- Card: Creativity -->
+            <div
+              class="flex items-start gap-4 p-5 rounded-xl shadow-sm hover:shadow-md transition border border-gray-100">
+              <div class="w-12 h-12 flex items-center justify-center bg-pink-100 text-pink-600 rounded-full">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M20 21v-2a4 4 0 00-3-3.87M4 21v-2a4 4 0 013-3.87m4-4a4 4 0 110-8 4 4 0 010 8z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Creativity</h3>
+                <p class="text-sm">Innovative problem-solving skills.</p>
+              </div>
+            </div>
+            <!-- Card: Leadership -->
+            <div
+              class="flex items-start gap-4 p-5 rounded-xl shadow-sm hover:shadow-md transition border border-gray-100">
+              <div class="w-12 h-12 flex items-center justify-center bg-green-100 text-green-600 rounded-full">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M17 16l4-4m0 0l-4-4m4 4H7" />
+                  <path d="M3 5v14a2 2 0 002 2h11" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Leadership</h3>
+                <p class="text-sm">Ability to lead and collaborate in teams.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- contact -->
+      <section class="pb-6 bg-fit" id="Contact">
+        <div class="justify-center flex items-center flex-col text-center">
+          <h4 class="font-bold text-xl text-center mt-4 "><i class="fab fa-twitter text-blue-500"></i> Contact</h4>
+          <h1 class="text-3xl xl:text-5xl font-bold my-4 inline-block">Get in touch</h1>
+          <p class="font-sans w-full lg:w-[450px] ">Want to chat? Just shoot me a dm <a
+              href="https://x.com/ujjawalyadavv" class="text-blue-500">with a direct question on twitter </a> or <a
+              href="mailto:aatishyadav31@gmail.com" class="text-blue-500">in e-mail</a> and I'll
+            respond whenever I can. I will ignore all soliciting.</p>
+        </div>
+      </section>
+      <!-- copy right -->
+      <div class=" justify-center items-center flex pb-[80px] lg:pb-[90px] xl:pb[50px] ">
+        <p class="text-gray-600/50 text-[10px] md:text-[14px] tracking-wide text-center select-none cursor-default">
+          &copy; All rights reserved by Ujjawal Yadav
+        </p>
+
+      </div>
+
+    </section>
+  </main>
+  <!-- GSAP cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- GSAP  scroll trigger cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- lenis cdn -->
+  <script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+  <!--  -->
+  <script src="script.js"></script>
+</body>
+
+</html>

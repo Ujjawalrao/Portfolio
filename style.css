@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    scroll-behavior: smooth;
+    background: #0b0c10;
+}
+body::-webkit-scrollbar{
+    width: 0 !important;
+}
+
+.dark{
+    background: #101111;
+    background-color: #121212;
+    color: white;
+}
+
+::selection {
+  background: #edededb2; 
+  color: #5d5f5d;    
+}
+
+navbar ul{
+    animation: opnav .9s ease-in ;
+    transition: all ease-in 1.1s;
+}
+@keyframes opnav {
+    0%{
+        transform: translateY(150px);
+        filter: blur(40px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0px);
+        filter: blur(0px);
+        opacity: 1;
+    }
+}
+
+@media (width < 375px) {
+    
+    navbar ul{
+        width: 90%;
+    }
+
+    navbar ul li i{
+        font-size: 1.2rem;
+    }
+}
